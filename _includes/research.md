@@ -36,6 +36,22 @@ Despite many theories and much data, there is still no consensus on why bubbles 
 
 <div class="paper" markdown="1">
 
+<input type="checkbox" id="abstract-curiosity" class="abstract-toggle-input">
+
+##### **Intrinsic Curiosity Overrides the Instinct to Avoid Harm**
+
+(with Bo Zhang, Emily Towner, and Dean Mobbs) <span class="paper-status">&middot; Under review</span>
+
+<label for="abstract-curiosity" class="abstract-toggle-label">Abstract</label> [Github](https://github.com/Curiosity-Fear-Decision-Making/Curiosity-Fear-Decision-Making-Task)
+
+<div class="abstract-text" markdown="1">
+Curiosity drives organisms to pursue knowledge under conditions they would otherwise avoid. Using ambiguous clickbait stimuli, we test the boundaries of curiosity by showing that participants were willing to satisfy their curiosity despite the increased risk of a tarantula bite, financial costs, and electric shocks. This willingness persisted despite participants rating clickbait answers as having little utility, reporting minimal influence from others’ interests, and experiencing increased self-induced anxiety. Functional magnetic resonance imaging analyses and a transformer model converged on the key role of the orbitofrontal cortex, showing that strengthening inhibitory inputs to the amygdala and dorsomedial prefrontal cortex favored information seeking. These results suggest that humans possess a powerful yet paradoxical drive to approach harm to satisfy their need to know.
+</div>
+
+</div>
+
+<div class="paper" markdown="1">
+
 <input type="checkbox" id="abstract-feeding" class="abstract-toggle-input">
 
 ##### **Feeding Attendance: The Impact of California’s Universal Meals Program on Public School Absenteeism**
@@ -49,22 +65,6 @@ This paper investigates the effects of California's Universal Meals Program (UMP
 </div>
 
 ### <strong>Selected Works in Progress</strong>
-
-<div class="paper" markdown="1">
-
-<input type="checkbox" id="abstract-curiosity" class="abstract-toggle-input">
-
-##### **How Curiosity Overcomes Fear**
-
-(with Bo Zhang, Emily Towner, and Dean Mobbs)
-
-<label for="abstract-curiosity" class="abstract-toggle-label">Abstract</label> [Github](https://github.com/Curiosity-Fear-Decision-Making/Curiosity-Fear-Decision-Making-Task)
-
-<div class="abstract-text" markdown="1">
-Curiosity is an intense, rewarding, and wondrous state that can impel us to risk life and limb to satisfy it. Across three studies, we show that people are remarkably willing to expose themselves to danger to satisfy their curiosity. First, participants were willing to incur financial costs to learn the answer to a clickbait statement, and experienced regret when they chose not to pursue it. Second, we extended this finding to physical risk: participants were willing to place their hand into a box despite varying probabilities of encountering a tarantula in order to obtain the answer to a clickbait question. Third, using functional neuroimaging (fMRI), we demonstrate that the drive to approach danger and the suppression of threat are supported by distinct neural systems—activity in the striatum was associated with the drive to approach danger, whereas orbitofrontal cortex activity was associated with suppressing the perceived risk of electric shock in the service of satisfying curiosity. Together, these results reveal a competition between curiosity and threat-avoidance drives, such that when curiosity is sufficiently strong, people are willing to take real risks to satisfy their need to know.
-</div>
-
-</div>
 
 <div class="paper" markdown="1">
 

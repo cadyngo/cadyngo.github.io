@@ -221,6 +221,25 @@ body:has(.about-post) {
   }
 }
 
+// The theme transitions "all" on links, which animates font-weight on the header links
+// (shifting their widths) and visibility on links inside a page (leaving the old page's
+// links visible for a moment after a switch). Inside the switching views, and on the
+// header while switching, only colors transition.
+.panels .view * {
+  transition-property: color, background-color, border-color;
+}
+
+.panels .navbar .nav-link {
+  transition: color 0.2s ease !important;
+}
+
+// Applied for a single change when a header link is clicked (see about.liquid), so the
+// header buttons switch pages instantly instead of sliding and fading.
+.panels.no-anim .view,
+.panels.no-anim .view.is-active {
+  transition: none !important;
+}
+
 @media (prefers-reduced-motion: reduce) {
   .panels .view,
   .panels .view.is-active {
