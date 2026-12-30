@@ -110,17 +110,26 @@ layout: default
   {% include projects_page.html %}
 </section>
 </div>
+<a class="scroll-cue" href="#cv" aria-label="Go to CV">CV <span aria-hidden="true">&darr;</span></a>
+</div>
+
+<div class="view view--cv" id="cv" data-view="cv">
+<div class="view__inner">
+<section class="home-cv">
+  {% include cv_page.html %}
+</section>
+</div>
 </div>
 
 <script>
-  // Three "pages" that cross-fade: scrolling past the end of one switches to the next, and
+  // Four "pages" that cross-fade: scrolling past the end of one switches to the next, and
   // scrolling up from the top of one goes back. Without JS (or with the .panels class
   // absent) the sections simply stack on one page.
   (function () {
     var root = document.documentElement;
     if (!root.classList.contains('panels')) return;
-    var order = ['about', 'research', 'projects'];
-    var paths = { '/': 'about', '/research/': 'research', '/projects/': 'projects' };
+    var order = ['about', 'research', 'projects', 'cv'];
+    var paths = { '/': 'about', '/research/': 'research', '/projects/': 'projects', '/cv/': 'cv' };
     var views = {};
     order.forEach(function (k) { views[k] = document.querySelector('.view--' + k); });
     var current = 'about';
@@ -164,7 +173,8 @@ layout: default
     // covers content. Re-checked on scroll, on any size change, and after a switch.
     var cues = [
       { view: views.about, end: views.about.querySelector('.about-links') },
-      { view: views.research, end: views.research.querySelector('.upon-request-footnote') }
+      { view: views.research, end: views.research.querySelector('.upon-request-footnote') },
+      { view: views.projects, end: views.projects.querySelector('.project-grid') }
     ];
     function updateCues() {
       cues.forEach(function (c) {

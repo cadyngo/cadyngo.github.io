@@ -1,0 +1,12 @@
+#!/bin/sh
+# Turn the CV PDF into the page images shown on the site. Run after replacing the PDF.
+# Needs pdftoppm (poppler) and cwebp (webp).
+set -e
+cd "$(dirname "$0")/.."
+tmp=$(mktemp -d)
+pdftoppm -r 200 -png assets/pdf/Ngo_Cady_CV.pdf "$tmp/page"
+for f in "$tmp"/page-*.png; do
+  cwebp -quiet -lossless "$f" -o "assets/img/cv/$(basename "$f" .png).webp"
+done
+echo "$(ls "$tmp" | wc -l | tr -d ' ') pages; if that changed, update the count in _includes/cv_page.html"
+rm -r "$tmp"

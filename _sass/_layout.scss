@@ -114,7 +114,8 @@ body:has(.about-post) {
 }
 
 .home-research,
-.home-projects {
+.home-projects,
+.home-cv {
   padding: 3rem 0 5rem;
 }
 
@@ -160,7 +161,8 @@ body:has(.about-post) {
 
   .view--about .view__inner,
   .view--research .view__inner,
-  .view--projects .view__inner {
+  .view--projects .view__inner,
+  .view--cv .view__inner {
     min-height: 100%;
     padding-top: 1.5rem;
     padding-bottom: max(9vh, 4rem);
@@ -175,7 +177,8 @@ body:has(.about-post) {
   }
 
   .home-research,
-  .home-projects {
+  .home-projects,
+  .home-cv {
     padding: 0;
   }
 
@@ -444,6 +447,31 @@ body:has(.about-post) {
 }
 
 // Projects page: a grid of cover images with short captions
+.cv-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+}
+
+.cv-download {
+  font-size: 0.95rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.cv-pages img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-bottom: 1.25rem;
+  border: 1px solid var(--global-divider-color);
+}
+
+// Take the glare off the white pages in dark mode.
+html[data-theme="dark"] .cv-pages img {
+  filter: brightness(0.88);
+}
+
 .project-intro {
   margin: -0.9rem 0 1.7rem;
   font-size: 1rem;

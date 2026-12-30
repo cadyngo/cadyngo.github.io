@@ -1,0 +1,10 @@
+<div class="cv-head">
+  <div class="research"><h3><strong>CV</strong></h3></div>
+  <a class="cv-download" href="{{ '/assets/pdf/Ngo_Cady_CV.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">Open PDF</a>
+</div>
+{% comment %} Page images come from the PDF: run bin/cv-pages after replacing it. {% endcomment %}
+<div class="cv-pages">
+  {% for n in (1..4) %}
+  <img src="{{ '/assets/img/cv/page-' | append: n | append: '.webp' | relative_url }}" width="1700" height="2200" loading="lazy" alt="CV, page {{ n }} of 4 (the PDF link above has the text)">
+  {% endfor %}
+</div>
