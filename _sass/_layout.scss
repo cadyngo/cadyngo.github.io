@@ -113,7 +113,8 @@ body:has(.about-post) {
   display: none;
 }
 
-.home-research {
+.home-research,
+.home-projects {
   padding: 3rem 0 5rem;
 }
 
@@ -158,7 +159,8 @@ body:has(.about-post) {
   }
 
   .view--about .view__inner,
-  .view--research .view__inner {
+  .view--research .view__inner,
+  .view--projects .view__inner {
     min-height: 100%;
     padding-top: 1.5rem;
     padding-bottom: max(9vh, 4rem);
@@ -167,12 +169,13 @@ body:has(.about-post) {
     justify-content: center;
   }
 
-  // Research is nearly a full page, so it is centered exactly (no lift like About has).
+  // Research is nearly a full page, so it only gets the room its scroll cue needs.
   .view--research .view__inner {
-    padding-bottom: 1.5rem;
+    padding-bottom: 4rem;
   }
 
-  .home-research {
+  .home-research,
+  .home-projects {
     padding: 0;
   }
 
@@ -438,6 +441,52 @@ body:has(.about-post) {
       }
     }
   }
+}
+
+// Projects page: a grid of cover images with short captions
+.project-intro {
+  margin: -0.9rem 0 1.7rem;
+  font-size: 1rem;
+  color: var(--global-text-color-light);
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2rem 1.75rem;
+
+  @media (max-width: 576px) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.project-tile {
+  color: var(--global-text-color);
+
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin-bottom: 0.65rem;
+    border: 1px solid var(--global-divider-color);
+  }
+
+  .project-name {
+    font-weight: 600;
+  }
+
+  .project-note {
+    float: right;
+    font-size: 0.85rem;
+    font-style: italic;
+    line-height: 1.8;
+    color: var(--global-text-color-light);
+  }
+}
+
+a.project-tile:hover {
+  color: var(--global-theme-color);
+  text-decoration: none;
 }
 
 .upon-request-footnote {
