@@ -42,7 +42,7 @@ Despite many theories and much data, there is still no consensus on why bubbles 
 
 (with Bo Zhang, Emily Towner, and Dean Mobbs) <span class="paper-status">&middot; Under review</span>
 
-<label for="abstract-curiosity" class="abstract-toggle-label">Abstract</label> [Github](https://github.com/Curiosity-Fear-Decision-Making/Curiosity-Fear-Decision-Making-Task)
+<label for="abstract-curiosity" class="abstract-toggle-label">Abstract</label> [GitHub](https://github.com/Curiosity-Fear-Decision-Making/Curiosity-Fear-Decision-Making-Task)
 
 <div class="abstract-text" markdown="1">
 Curiosity drives organisms to pursue knowledge under conditions they would otherwise avoid. Using ambiguous clickbait stimuli, we test the boundaries of curiosity by showing that participants were willing to satisfy their curiosity despite the increased risk of a tarantula bite, financial costs, and electric shocks. This willingness persisted despite participants rating clickbait answers as having little utility, reporting minimal influence from others’ interests, and experiencing increased self-induced anxiety. Functional magnetic resonance imaging analyses and a transformer model converged on the key role of the orbitofrontal cortex, showing that strengthening inhibitory inputs to the amygdala and dorsomedial prefrontal cortex favored information seeking. These results suggest that humans possess a powerful yet paradoxical drive to approach harm to satisfy their need to know.

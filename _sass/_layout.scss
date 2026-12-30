@@ -2,6 +2,10 @@
  * Content
  ******************************************************************************/
 
+// Text sizes: greeting 2.5rem, headings 1.75rem, then these two for everything else.
+$text-size: 1.05rem;
+$detail-size: 0.95rem;
+
 html {
   min-height: 100%;
   background-color: var(--global-bg-color);
@@ -199,9 +203,7 @@ body:has(.about-post) {
     bottom: 1.25rem;
     left: 50%;
     transform: translateX(-50%);
-    font-size: 0.78rem;
-    text-transform: uppercase;
-    letter-spacing: 0.07em;
+    font-size: $detail-size;
     color: var(--global-text-color-light);
     text-decoration: none;
 
@@ -266,7 +268,7 @@ body:has(.about-post) {
 
 .pronounce-note {
   white-space: nowrap;
-  font-size: 1rem;
+  font-size: $detail-size;
   font-weight: 400;
   font-style: italic;
   color: var(--global-text-color-light);
@@ -306,7 +308,7 @@ body:has(.about-post) {
     min-width: 0;
 
     p {
-      font-size: 1.1rem;
+      font-size: $text-size;
       line-height: 1.72;
       margin: 0 0 1.25rem;
       text-align: left;
@@ -323,7 +325,7 @@ body:has(.about-post) {
     flex-wrap: wrap;
     gap: 0.4rem 1.6rem;
     margin: 0;
-    font-size: 1rem;
+    font-size: $detail-size;
 
     a {
       text-decoration: underline;
@@ -379,9 +381,7 @@ body:has(.about-post) {
   .abstract-toggle-label {
     display: inline-block;
     font-family: inherit;
-    font-size: 0.78rem;
-    text-transform: uppercase;
-    letter-spacing: 0.07em;
+    font-size: $detail-size;
     margin: 0 1rem 0.3rem 0;
     color: var(--global-theme-color);
     text-decoration: none;
@@ -416,7 +416,7 @@ body:has(.about-post) {
   .abstract-text {
     display: none;
     margin: 0.2rem 0 0.9rem;
-    font-size: 0.92rem;
+    font-size: $detail-size;
     line-height: 1.6;
     color: var(--global-text-color-light);
   }
@@ -429,14 +429,14 @@ body:has(.about-post) {
     margin-bottom: 1.6rem;
 
     h5 {
-      font-size: 1.05rem;
+      font-size: $text-size;
       line-height: 1.35;
       margin: 0 0 0.4rem;
     }
 
     p {
       margin: 0 0 0.55rem;
-      font-size: 0.85rem;
+      font-size: $detail-size;
       color: var(--global-text-color-light);
 
       &:last-child {
@@ -454,9 +454,7 @@ body:has(.about-post) {
 }
 
 .cv-download {
-  font-size: 0.95rem;
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
+  font-size: $detail-size;
 }
 
 .cv-pages img {
@@ -474,7 +472,7 @@ html[data-theme="dark"] .cv-pages img {
 
 .project-intro {
   margin: -0.9rem 0 1.7rem;
-  font-size: 1rem;
+  font-size: $detail-size;
   color: var(--global-text-color-light);
 }
 
@@ -501,35 +499,53 @@ html[data-theme="dark"] .cv-pages img {
 
   .project-name {
     font-weight: 600;
+    font-size: $text-size;
   }
 
   .project-text {
     display: block;
     margin-top: 0.15rem;
-    font-size: 0.95rem;
+    font-size: $detail-size;
     line-height: 1.55;
     color: var(--global-text-color-light);
   }
 
   .project-note {
     float: right;
-    font-size: 0.85rem;
+    font-size: $detail-size;
     font-style: italic;
-    line-height: 1.8;
+    line-height: 1.7;
     color: var(--global-text-color-light);
   }
 }
 
-a.project-tile:hover {
+// Tiles that link somewhere: name in the link color with an arrow (text style, not emoji).
+a.project-tile .project-name {
   color: var(--global-theme-color);
+}
+
+a.project-tile .project-name::after {
+  content: " \2197\FE0E";
+  font-size: 0.85em;
+}
+
+a.project-tile:hover {
   text-decoration: none;
+}
+
+a.project-tile:hover .project-name {
+  text-decoration: underline;
+}
+
+a.project-tile:hover img {
+  border-color: var(--global-theme-color);
 }
 
 .upon-request-footnote {
   margin-top: 1.6rem;
   padding-top: 1.6rem;
   border-top: 1px solid var(--global-divider-color);
-  font-size: 0.8rem;
+  font-size: $detail-size;
   font-style: italic;
   color: var(--global-theme-color);
 }
