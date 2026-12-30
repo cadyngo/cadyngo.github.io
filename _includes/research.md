@@ -8,7 +8,7 @@
 
 ##### **Skin in the Game: Electrodermal Arousal, Expectations, and Bubbles in Experimental Asset Markets**
 
-(with Thomas Henning, Ross Spoon, Filip-Mihai Toma, Colin Camerer, and Alec Smith) <span class="paper-status">&middot; Under review</span>
+(with Thomas Henning, Ross Spoon, Filip-Mihai Toma, Jiatong Han, Colin Camerer, and Alec Smith) <span class="paper-status">&middot; Under review</span>
 
 <label for="abstract-bubbles" class="abstract-toggle-label">Abstract</label> [Paper](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7525744) [Poster](/assets/pdf/Ngo_Cady_Poster_Bubbles.pdf) <!-- [Slides](/assets/pdf/Ngo_Cady_Slides_Bubbles.pdf) -->
 

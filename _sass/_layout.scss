@@ -4,7 +4,7 @@
 
 // Text sizes: greeting 2.5rem, headings 1.75rem, then these two for everything else.
 $text-size: 1.05rem;
-$detail-size: 0.95rem;
+$detail-size: 0.93rem;
 
 html {
   min-height: 100%;
@@ -397,6 +397,7 @@ body:has(.about-post) {
 
   .paper-status {
     font-style: italic;
+    white-space: nowrap;
   }
 
   a:has(+ .upon-request-mark) {
