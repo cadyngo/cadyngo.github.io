@@ -6,12 +6,12 @@
 
 :root {
   color-scheme: light;
-  --global-bg-color: #e5dfd2;
+  --global-bg-color: #e2dee3;
   --global-code-bg-color: #{$code-bg-color-light};
-  --global-text-color: #1d1b19;
-  --global-text-color-light: #655f57;
-  --global-theme-color: #8a3180;
-  --global-hover-color: #8a3180;
+  --global-text-color: #1f1d22;
+  --global-text-color-light: #5e5963;
+  --global-theme-color: #7f3a76;
+  --global-hover-color: #7f3a76;
   --global-hover-text-color: #{$white-color};
   --global-footer-bg-color: #{$grey-color-dark};
   --global-footer-text-color: #{$grey-color-light};
@@ -19,7 +19,7 @@
   --global-distill-app-color: #{$grey-color};
   --global-divider-color: rgba(0, 0, 0, 0.14);
   --global-bg-swirl-opacity: 0.05;
-  --global-card-bg-color: #dcd5c7;
+  --global-card-bg-color: #d8d3da;
   --global-highlight-color: #{$red-color-dark};
   --global-back-to-top-bg-color: rgba(
     #{color.channel($black-color, "red", $space: rgb)},
