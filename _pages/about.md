@@ -31,7 +31,7 @@ latest_posts:
 
 I am a **[Chen Predoctoral Research Fellow](https://neuroscience.caltech.edu/people/cady-ngo)** in Social and Decision Neuroscience with the **[Camerer Group at Caltech](https://camerergroup.sites.caltech.edu)**. I recently graduated from Grinnell College with dual BAs in Economics and Mathematics, with a concentration in Statistics.
 
-I study how people form beliefs and make decisions, from financial markets to everyday food choices. I run experiments to collect behavioral, physiological, and neural data, which I use to build simulations with AI agents and test new ideas closer to the population level.
+I study how people form beliefs and make decisions, from financial markets to everyday food choices. I run experiments to collect behavioral, physiological, and neural data, which I use to build AI agent simulations, with the goal of testing new ideas closer to the population level.
 
 <!--
 Perhaps a natural consequence of my liberal arts background is an inability to stick to one discipline, but underlying it all is a desire to understand social and behavioral questions in ways that can better inform decisions and policies.
