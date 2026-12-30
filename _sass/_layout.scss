@@ -475,6 +475,14 @@ body:has(.about-post) {
     font-weight: 600;
   }
 
+  .project-text {
+    display: block;
+    margin-top: 0.15rem;
+    font-size: 0.95rem;
+    line-height: 1.55;
+    color: var(--global-text-color-light);
+  }
+
   .project-note {
     float: right;
     font-size: 0.85rem;
