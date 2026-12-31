@@ -163,9 +163,28 @@ layout: default
       if (instant) { void views[name].offsetHeight; root.classList.remove('no-anim'); }
       updateCues();
       history.replaceState(null, '', name === 'about' ? location.pathname + location.search : '#' + name);
+      countView(name);
       locked = true;
       setTimeout(function () { locked = false; }, instant ? 100 : 900);
     }
+
+    // GoatCounter only counts page loads, so report each view as the page it stands for
+    // (/research/ and so on). A view counts once per load, and only after a second on
+    // screen, so scrolling straight past it doesn't count.
+    var counted = {}, countTimer = null;
+    function pathOf(name) { return name === 'about' ? '/' : '/' + name + '/'; }
+    var titles = { research: 'Research', projects: 'Projects', cv: 'CV' };
+    function titleOf(name) { return (titles[name] ? titles[name] + ' | ' : '') + document.title.trim(); }
+    function countView(name) {
+      clearTimeout(countTimer);
+      if (counted[name]) return;
+      countTimer = setTimeout(function () {
+        if (!window.goatcounter || !window.goatcounter.count) return;
+        counted[name] = true;
+        window.goatcounter.count({ path: pathOf(name), title: titleOf(name), referrer: '' });
+      }, 1000);
+    }
+
     function next() { return order[order.indexOf(current) + 1]; }
     function previous() { return order[order.indexOf(current) - 1]; }
 
@@ -254,6 +273,13 @@ layout: default
 
     var start = location.hash.slice(1);
     if (order.indexOf(start) > 0) show(start);
+    // The first count comes from GoatCounter itself; make it name the view the link opened.
+    counted[current] = true;
+    if (current !== 'about') {
+      window.goatcounter = window.goatcounter || {};
+      window.goatcounter.path = pathOf(current);
+      window.goatcounter.title = titleOf(current);
+    }
     updateCues();
   })();
 </script>
